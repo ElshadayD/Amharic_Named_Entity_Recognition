@@ -6,7 +6,7 @@
 This project explores Named Entity Recognition (NER) for Amharic using the multilingual transformer model **XLM-RoBERTa-base**.
 
 The task involves identifying and classifying named entities in Amharic text using the BIO tagging scheme. The project also investigates the impact of class imbalance on NER performance by comparing standard cross-entropy loss with class-weighted cross-entropy loss.
-
+![Project Demo](NER.png)
 ## Dataset
 
 - **Source:** EthioNLP
